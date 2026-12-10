@@ -1,0 +1,16 @@
+Experiment : 16
+AIM : Write a program to print the following patterns: 
+a) 
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+b) 
+               * 
+            * * 
+         * * * 
+       * * * * 
+    * * * * * 
+* * * * * *
