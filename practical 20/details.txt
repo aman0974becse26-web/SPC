@@ -1,0 +1,3 @@
+Experiment : 20 
+AIM : Write user-defined functions for
+(a)	calculating factorial  (b) checking prime number (c) swapping two numbers
