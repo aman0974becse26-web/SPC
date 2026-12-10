@@ -1,0 +1,6 @@
+Experiment : 18
+AIM : Write programs for: 
+
+(a) printing first 10 Fibonacci numbers
+ (b) sum of even numbers till N
+ (c) use break/continue/go to in a loop.
