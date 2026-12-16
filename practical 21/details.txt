@@ -1,0 +1,2 @@
+Experiment : 21
+AIM : Experiment with auto, static, register and extern variables.
