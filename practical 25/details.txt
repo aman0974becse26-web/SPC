@@ -1,0 +1,2 @@
+Experiment : 25
+AIM : Use array concept to find transpose of a Matrix
